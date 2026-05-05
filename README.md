@@ -128,12 +128,10 @@ This creates an optimized production build in the `dist` folder.
 
 Feel free to fork this project and make it your own! Add features, improve design, or use it as a learning resource.
 
-## 📄 License
 
-Free to use for learning and portfolio projects!
 
 ---
 
-**Built with ❤️ by a developer who believes in you!**
+
 
 *Remember: Every expert was once a beginner. Keep building, keep learning!* 🚀
